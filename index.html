@@ -437,29 +437,36 @@ a.primary:hover {
 }
 .heroArt {
   position: absolute;
-  left: 35%;
-  width: 64%;
+  left: 36%;
+  width: 63%;
   top: 9%;
   height: 82%;
-  display: block;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  container-type: size;
   animation: enter 0.45s ease both;
 }
-.heroArt > img {
+.spotlight {
+  display: block;
+  position: relative;
+  width: min(92%, calc(92cqh * var(--ratio)));
+  aspect-ratio: var(--ratio);
+  transform: rotate(-7deg);
+  transition: transform 0.45s;
+}
+.spotlight img {
   width: 100%;
   height: 100%;
   object-fit: contain;
   filter: brightness(1.13) contrast(1.05) drop-shadow(1px 20px 15px #0009);
-  transform: rotate(-10deg);
-  transition: transform 0.45s;
 }
-.heroArt:hover > img {
-  transform: rotate(-10deg) scale(1.025);
+.heroArt:hover .spotlight {
+  transform: rotate(-7deg) scale(1.025);
 }
 .marker {
   position: absolute;
-  display: flex;
-  flex-direction: column;
-  align-items: start;
+  transform: rotate(7deg);
   font-size: 0.875rem;
   text-align: left;
   font-weight: 550;
@@ -467,11 +474,15 @@ a.primary:hover {
   color: white;
   text-shadow: 0 2px 6px #000;
   line-height: 1.25;
-  --d: clamp(26px, 3vw, 48px);
+  --d: clamp(20px, 2.1vw, 35px);
 }
 .marker span {
+  position: absolute;
+  left: var(--d);
+  bottom: var(--d);
+  width: max-content;
   padding: 6px 9px;
-  background: #0d1115ab;
+  background: #0d1115cb;
   border-left: 2px solid var(--green);
   border-radius: 0 3px 3px 0;
 }
@@ -485,11 +496,11 @@ a.primary:hover {
 .marker b {
   position: absolute;
   left: 0;
-  bottom: 0;
+  top: 0;
   height: 1px;
   background: #efffd2b8;
-  width: var(--d);
-  transform: rotate(135deg);
+  width: calc(var(--d) * 1.415);
+  transform: rotate(-45deg);
   transform-origin: left;
 }
 .marker b:after {
@@ -498,7 +509,7 @@ a.primary:hover {
   width: 7px;
   height: 7px;
   border: 3px solid #212619;
-  right: 0;
+  left: -6px;
   top: -6px;
   border-radius: 50%;
   background: var(--green);
@@ -506,43 +517,29 @@ a.primary:hover {
     0 0 0 1px #cfed8ea6,
     0 0 12px #c2fc44;
 }
-.marker.m0 {
-  left: 37%;
-  top: 82%;
+.m0 > span {
+  top: var(--d);
+  bottom: auto;
 }
 .m0 b {
-  bottom: auto;
-  top: 0;
-  transform: rotate(224deg);
+  transform: rotate(45deg);
 }
-.marker.m1 {
-  left: 65%;
-  bottom: 79%;
+.art0 .m1,
+.art1 .m1 {
+  --d: 7.7cqw;
 }
-.art1 .m0 {
-  left: 48%;
-  top: 78%;
-}
-.art1 .m1,
 .art2 .m1 {
-  left: 73%;
-  bottom: 76%;
-}
-.art1 .m1 b,
-.art2 .m1 b {
-  left: 100%;
-  transform: rotate(52deg);
-}
-.art2 .m0 {
-  left: 56%;
+  --d: 10.7cqw;
 }
 .art3 .m0 {
-  left: 26%;
-  top: 76%;
+  --d: 7.5cqw;
 }
-.art3 .m1 {
-  left: 49%;
-  bottom: 80%;
+.art3 .m0 > span {
+  left: auto;
+  right: var(--d);
+}
+.art3 .m0 b {
+  transform: rotate(135deg);
 }
 .carousel,
 .dots {
@@ -763,7 +760,8 @@ h2 .slashes {
 .types button:nth-child(3) i,
 .types button:last-child i {
   width: 22px;
-  mask-size: 149% auto;
+  mask-size: contain;
+  transform: none;
 }
 .types svg,
 .mini svg,
@@ -1035,16 +1033,6 @@ footer span {
     transform: none;
   }
 }
-.art0 .m0 {
-  left: 33%;
-}
-.art0 .m1 {
-  bottom: 84%;
-  left: 61%;
-}
-.art0 .m1 b {
-  width: calc(var(--d) * 1.35);
-}
 .empty {
   padding: 72px 16px;
   border: 1px dashed #34383e;
@@ -1186,6 +1174,8 @@ details,
 }
 .result img {
   width: 108px;
+  aspect-ratio: 2.55;
+  object-fit: contain;
 }
 .result svg {
   margin-left: auto;
@@ -1234,8 +1224,25 @@ details,
   width: 100%;
   max-height: 198px;
   object-fit: contain;
-  padding: 8px;
+  padding: 14px 16px 8px;
   filter: brightness(1.15) drop-shadow(0 6px 6px #0008);
+}
+.artCaption {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 13px;
+  gap: 6px;
+  color: #d0d9db;
+  font-size: 0.78rem;
+  background: #101619ab;
+}
+.artCaption .out {
+  font-size: inherit;
+  min-height: 34px;
+  white-space: nowrap;
 }
 .variants {
   flex-wrap: wrap;
@@ -1423,6 +1430,8 @@ summary {
 }
 .compareGrid img {
   width: 100%;
+  aspect-ratio: 2.6;
+  object-fit: contain;
   filter: brightness(1.2);
   margin-bottom: 14px;
 }
@@ -1503,6 +1512,8 @@ summary {
 }
 .editor img {
   width: 43%;
+  aspect-ratio: 2.5;
+  object-fit: contain;
   filter: brightness(1.2);
 }
 .editor > label,
@@ -1861,12 +1872,6 @@ summary {
     inset: 26% 1% auto;
     width: 98%;
     height: 49%;
-  }
-  .heroArt > img {
-    transform: rotate(-9deg);
-  }
-  .heroArt:hover > img {
-    transform: rotate(-9deg);
   }
   .carousel {
     right: 13px;
@@ -2323,14 +2328,6 @@ summary {
 .hero {
   width: 100%;
 }
-@media (max-width: 1150px) and (min-width: 971px) {
-  .marker.m0 {
-    top: 79%;
-  }
-  .art0 .m1 {
-    bottom: 81%;
-  }
-}
 @media (max-width: 760px) {
   .types {
     padding-right: 22px;
@@ -2504,4 +2501,4 @@ summary {
     gap: 6px;
   }
 }
-</style></head><body><div id="app"></div><script src="./club.js?v=20261217b"></script></body></html>
+</style></head><body><div id="app"></div><script src="./club.js?v=20261218c"></script></body></html>
