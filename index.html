@@ -1,6 +1,6 @@
-<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>枪匠社 · MW4 中文配装库</title><meta name="description" content="使命召唤：现代战争 4 中文枪械、玩家配装与版本更新"><link rel="icon" href="./favicon.svg"><style>@font-face {
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0e1012"><meta name="referrer" content="no-referrer"><title>枪匠社 · MW4 中文配装库</title><meta name="description" content="查阅 31 把 MW4 武器的官方图片、多人、DMZ 和战区配装及更新日志，分享你的实战配装。"><link rel="alternate" hreflang="en" href="https://cod.2017zyl.xyz/en/"><link rel="alternate" hreflang="zh-Hans" href="https://cod.2017zyl.xyz/"><link rel="icon" href="/mw4-gunsmith-cn/favicon.svg"><style>@font-face {
   font-family: Barlow;
-  src: url("./heading.woff2") format("woff2");
+  src: url("/mw4-gunsmith-cn/heading.woff2") format("woff2");
   font-weight: 800;
   font-display: swap;
 }
@@ -305,7 +305,7 @@ a.primary:hover {
   aspect-ratio: 3.55;
   min-height: 346px;
   border: 1px solid #393f3c;
-  background: #171b19 url(./hangar.webp) center 54% / cover no-repeat;
+  background: #171b19 url(/mw4-gunsmith-cn/hangar.webp) center 54% / cover no-repeat;
 }
 .hero:before,
 .hGrid {
@@ -2501,4 +2501,211 @@ summary {
     gap: 6px;
   }
 }
-</style></head><body><div id="app"></div><script src="./club.js?v=20261218c"></script></body></html>
+
+/* Language and layout for the bilingual site */
+.localeChoice {
+  display:flex;position:relative;align-items:center;justify-content:center;
+  color:#e4e9e9;min-width:45px;height:32px;
+  border:1px solid #52595f;border-radius:6px;
+  font-weight:650;font-size:13px;line-height:1;cursor:pointer;
+}
+.localeChoice span {pointer-events:none;letter-spacing:1px;padding-left:2px}
+.localeChoice select {position:absolute;inset:0;opacity:0;cursor:pointer;height:100%;width:100%;padding:0}
+.localeChoice:hover,.localeChoice:focus-within {border-color:var(--green);color:var(--green)}
+.artCaption a:first-child:hover {color:var(--green)}
+html:lang(en) .localName {display:none}
+html:lang(en) .logo b {font:800 1.6rem/1 var(--head);letter-spacing:0;text-transform:uppercase}
+html:lang(en) .headerIn {gap:clamp(15px,3vw,46px)}
+html:lang(en) nav {gap:clamp(14px,2.65vw,40px)}
+html:lang(en) nav button {letter-spacing:0}
+html:lang(en) .hero p {line-height:1.48;max-width:394px}
+html:lang(en) .typeLine {gap:9px;font-size:clamp(.81rem,1.08vw,1rem)}
+html:lang(en) .hero h1 {font-size:clamp(50px,6.7vw,96px);line-height:1}
+html:lang(en) .hero h1.long {font-size:clamp(38px,4.6vw,70px)}
+html:lang(en) .cardFoot h3 {font-size:1.03rem}
+html:lang(en) .cardName .weaponName {letter-spacing:0}
+html:lang(en) .cardName {gap:8px}
+html:lang(en) .types button {font-size:0.88rem;padding-inline:11px}
+html:lang(en) .filters .select {flex-shrink:0}
+html:lang(en) .patchBrief p,html:lang(en) .patch p {line-height:1.6}
+html:lang(en) .meta,html:lang(en) .sub {letter-spacing:0}
+html:lang(en) .heroText .actions button {padding-inline:16px}
+html:lang(en) .cardFoot .sub {gap:6px;font-size:.79rem}
+html:lang(en) .cardFoot .mini {padding-inline:9px}
+html:lang(en) .variants button {height:auto;min-height:34px;white-space:normal}
+html:lang(en) .patch .kind {min-width:58px}
+html:lang(en) .detailTitle {flex-wrap:wrap}
+html:lang(en) .detailTitle .save {position:absolute;right:20px}
+html:lang(en) .detailTitle {padding-right:38px}
+html:lang(en) .heroText .actions {gap:9px}
+@media(max-width:1220px) {
+  html:lang(en) .types i {display:none}
+  html:lang(en) .types button {padding-inline:9px}
+  html:lang(en) .utilities {gap:6px}
+  html:lang(en) .logo span, html:lang(en) .utilities i {display:none}
+  html:lang(en) .logo b {font-size:1.4rem}
+  html:lang(en) .cardFoot .sub span:last-child:not(:first-child) {white-space:nowrap}
+  html:lang(en) .cardFoot .sub {font-size:.73rem}
+}
+@media(min-width:761px) and (max-width:1024px) {
+  html:lang(en) .logo b {font-size:1.2rem}
+  html:lang(en) nav button {font-size:.84rem}
+  html:lang(en) nav {gap:12px}
+  html:lang(en) .headerIn {gap:11px}
+  html:lang(en) .utilities .primary {padding-inline:10px}
+  html:lang(en) .utilities .primary svg {display:none}
+  html:lang(en) .heroText .actions button {padding-inline:11px;font-size:.87rem}
+  html:lang(en) .typeLine {flex-wrap:wrap;gap:6px}
+  html:lang(en) .hero p {max-width:94%;font-size:.89rem}
+  html:lang(en) .hero h1.long {font-size:4.25vw}
+  html:lang(en) .hero .tagline {font-size:.77rem}
+  html:lang(en) .actions svg {width:15px}
+  .headerIn {gap:12px}
+  .utilities {gap:5px}
+}
+@media(max-width:890px) and (min-width:761px) {
+  html:lang(en) .logo b {display:none}
+  html:lang(en) .logo span {display:inline}
+}
+@media(max-width:760px) {
+  html:lang(en) .headerIn {gap:0}
+  html:lang(en) nav {gap:6px;justify-content:space-between}
+  html:lang(en) nav button {font-size:clamp(.74rem,3.4vw,.95rem)}
+  html:lang(en) .hero h1 {font-size:clamp(38px,10vw,56px)}
+  html:lang(en) .hero h1.long {font-size:clamp(29px,7.8vw,43px)}
+  html:lang(en) .hero p {max-width:none;line-height:1.4;bottom:71px;font-size:.87rem}
+  html:lang(en) .hero {height:402px}
+  html:lang(en) .heroArt {top:26%;height:43%}
+  html:lang(en) .hero .typeLine {display:none}
+  html:lang(en) .actions button {height:41px}
+  html:lang(en) .sectionTitle h2 {font-size:1.3rem}
+  html:lang(en) .heroText .actions button {padding-inline:7px}
+  html:lang(en) .switcher button {padding-inline:9px}
+  html:lang(en) .cardFoot .sub {font-size:.8rem}
+  html:lang(en) .communityError {overflow-wrap:anywhere}
+  html:lang(en) footer {flex-wrap:wrap}
+  html:lang(en) .tools button {padding-inline:8px}
+  html:lang(en) .detailTitle {gap:6px}
+  html:lang(en) .statrow small {font-size:.69rem}
+}
+@media(max-width:520px) {
+  .localeChoice {min-width:40px;font-size:12px;height:29px}
+  html:lang(en) .logo b {font-size:1.18rem}
+  html:lang(en) .utilities .primary {font-size:.81rem;padding-inline:9px}
+  html:lang(en) .utilities .primary svg {display:none}
+  html:lang(en) .utilities {gap:5px}
+  html:lang(en) .headerIn .icon {width:28px}
+  html:lang(en) .sectionTitle {flex-wrap:wrap;gap:10px}
+  html:lang(en) .sectionTitle h2 {font-size:1.17rem;gap:7px}
+  html:lang(en) .sectionTitle .secondary {padding-inline:10px;font-size:.84rem}
+  html:lang(en) .filters .select select {max-width:120px}
+  html:lang(en) .tagline {font-size:.7rem;letter-spacing:0;gap:6px}
+  html:lang(en) .bulletin {gap:9px}
+  html:lang(en) .hero {height:378px}
+  html:lang(en) .hero p {font-size:.81rem}
+  html:lang(en) .switcher button {font-size:.8rem;padding-inline:8px}
+  html:lang(en) .heroText .actions button {font-size:.86rem}
+  html:lang(en) .standalone .switcher {max-width:100%}
+  html:lang(en) .standalone .hubNav {flex-wrap:wrap}
+  html:lang(en) .forms {gap:6px}
+  html:lang(en) .forms select {font-size:.8rem}
+}
+@media(max-width:385px){
+  html:lang(en) .logo b {font-size:1.03rem}
+  html:lang(en) .logo img {width:25px}
+  html:lang(en) .hero p {font-size:.78rem}
+  .utilities {gap:4px}
+}
+@media(max-width:355px){
+  .utilities .primary svg {display:none}
+  html:lang(en) .logo b {display:none}
+  html:lang(en) .logo span {display:inline}
+  html:lang(en) .hero .tagline {font-size:.64rem}
+}
+@media (min-width:761px) and (max-width:1080px) {
+  html:lang(en) .hero .typeLine {font-size:0.79rem;gap:5px}
+  html:lang(en) .hero .typeLine i:last-of-type {display:none}
+  html:lang(en) .hero .typeLine {font-size:0}
+  html:lang(en) .hero .typeLine::before {content:attr(data-label);font-size:0.8rem}
+  html:lang(en) .hero .typeLine i {display:none}
+  html:lang(en) .types {mask-image:linear-gradient(to right,black 92%,transparent);padding-right:22px}
+}
+@media (max-width: 370px) {
+  html:lang(en) .patch {grid-template-columns:55px minmax(0,1fr) 69px;gap:7px}
+  html:lang(en) .patch button {font-size:.78rem;white-space:normal;text-align:right;line-height:1.35}
+  html:lang(en) .patch small {display:block;margin-left:0}
+  html:lang(en) .patch div {overflow-wrap:anywhere}
+}
+
+/* Warzone roles, separate balance feeds and compact selectors */
+.switcher button[data-mode="WZ"] { gap: 5px }
+.switcher button[data-mode="WZ"].active { color: var(--green); background:#c1fa4916;box-shadow:inset 0 0 0 1px #c1fa493f }
+.wzEnglish {font-size:0.88em}
+.hero[data-mode="WZ"] .tagline {letter-spacing:.07em}
+.roleBar, .roleTabs { display:flex; align-items:center }
+.roleBar { justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);margin:-4px 0 16px }
+.roleBar small { font-size:.81rem;text-align:right;line-height:1.4;white-space:nowrap }
+.roleTabs { gap:clamp(14px,2vw,26px);overflow-x:auto;scrollbar-width:none }
+.roleTabs::-webkit-scrollbar {display:none}
+.roleTabs button { color:#aeb5b7; font-weight:550;flex:none;font-size:.92rem;padding:8px 0 11px;border-bottom:2px solid transparent }
+.roleTabs button:hover, .roleTabs button[aria-pressed="true"] {color:var(--green)}
+.roleTabs button[aria-pressed="true"] {border-bottom-color:var(--green)}
+.wzTip {padding:8px 12px;border-left:2px solid var(--green);background:#bffa4910;font-size:0.88rem}
+.syncGroup {display:grid;gap:8px}
+.syncGroup .sync strong {color:var(--text)}
+.syncGroup .sync > span {font-size:.83rem;color:var(--dim)}
+.dateTitle h3 small {font:600 .78rem/1 var(--font);letter-spacing:.05em}
+.cardFoot .sub {flex-wrap:wrap;row-gap:4px}
+.hero[data-mode="WZ"] .art1 .spotlight {width:min(80%,calc(85cqh * var(--ratio)))}
+.hero[data-mode="WZ"] .art1 .m0 {--d:6.9cqw}
+.hero[data-mode="WZ"] .art1 .m1 {--d:8.3cqw}
+.hero[data-mode="WZ"] .art2 .m1 {--d:8.8cqw}
+.hero[data-mode="WZ"] .art3 .m1 {--d:7cqw}
+@media(max-width:800px){
+  .roleBar {display:block;margin:0 0 13px}
+  .roleBar small {display:none}
+  .roleTabs {gap:20px}
+  .roleTabs button {font-size:.85rem}
+  .wzEnglish {display:none}
+  .syncGroup .sync {display:flex;gap:7px}
+  .syncGroup .sync > span {margin-left:0}
+}
+@media(max-width:600px){
+  .sectionTitle:has(.switcher) {flex-wrap:wrap}
+  .standalone .sectionTitle:has(.switcher), html:lang(en) .sectionTitle:has(.switcher) {gap:12px;}
+  .sectionTitle .switcher {max-width:100%;gap:2px}
+  .sectionTitle .switcher button {padding-inline:9px;min-width:0;letter-spacing:0}
+  html:lang(en) .sectionTitle .switcher, .standalone .sectionTitle .switcher {width:100%;flex-basis:100%}
+  html:lang(en) .sectionTitle .switcher button, .standalone .sectionTitle .switcher button {flex:auto; padding-inline:6px}
+  .roleTabs {gap:15px}
+  .roleTabs button {font-size:.81rem}
+  .roleBar {margin-top:-4px}
+  .hero[data-mode="WZ"] .tagline {letter-spacing:.02em}
+  .wzTtk {display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:16px 22px}
+  .wzTtk span {min-width:0}
+  .syncGroup .sync {font-size:.81rem;padding:12px 10px}
+  .syncGroup .sync > span {flex-basis:auto;font-size:.78rem}
+}
+@media(max-width:380px){
+  .sectionTitle .switcher button {font-size:.77rem;padding-inline:7px}
+  .sectionTitle .switcher {margin-inline:0}
+  .roleTabs {gap:12px}
+  .hero[data-mode="WZ"] .tagline {font-size:.66rem}
+}
+
+.roleShort {display:none}
+@media (max-width:455px) {
+  html:lang(en) .roleTabs {justify-content:space-between;gap:6px}
+  html:lang(en) .roleTabs button {font-size:clamp(.71rem,3.3vw,.86rem)}
+  .roleShort {display:inline}
+  .roleFull {display:none}
+}
+
+@media (max-width:930px) {
+  html:lang(en) .bitems > span:nth-child(n + 2) {display:none}
+}
+@media (max-width:365px) {
+  html:lang(en) .bulletin strong {font-size:.72rem;gap:4px}
+  html:lang(en) .bulletin {font-size:.72rem;gap:5px;padding-inline:7px}
+}
+</style></head><body><div id="app"></div><script src="/mw4-gunsmith-cn/club.js?v=d62942b3420f"></script></body></html>
